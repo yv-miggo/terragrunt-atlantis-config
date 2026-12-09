@@ -5,6 +5,10 @@ on:
     tags:
       - "v*"
 
+# The release step publishes the binaries onto the tag's GitHub release.
+permissions:
+  contents: write
+
 jobs:
   create-release:
     name: Create Release
